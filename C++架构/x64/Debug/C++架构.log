@@ -1,0 +1,16 @@
+﻿  Bullet.cpp
+  button.cpp
+  EndView.cpp
+  Entity.cpp
+  GameView.cpp
+  main.cpp
+C:\Users\ASUS\Desktop\plane war\PlaneFight\PlaneFight\C++架构\GameView.cpp(118,67): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+C:\Users\ASUS\Desktop\plane war\PlaneFight\PlaneFight\C++架构\GameView.cpp(145,59): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+C:\Users\ASUS\Desktop\plane war\PlaneFight\PlaneFight\C++架构\GameView.cpp(527,19): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  MenuView.cpp
+  Plane.cpp
+  SettingView.cpp
+  TeamIntroduceView.cpp
+  utils.cpp
+  正在生成代码...
+  C++架构.vcxproj -> C:\Users\ASUS\Desktop\plane war\PlaneFight\PlaneFight\x64\Debug\PlaneFight.exe
